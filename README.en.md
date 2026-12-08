@@ -55,7 +55,7 @@
 - [x] Scenes & passthrough
   - [x] Default "Citrus Orchard Clear Sky" scene is bundled; the other 7 scenes have previews and download on demand (Poly Haven CC0 HDRIs; 4K ASTC on Quest, 2K WebP fallback elsewhere); one tap to switch to real-environment passthrough
 - [x] Network sources & library
-  - [x] Play from USB drives (1.6.2+, hot-plug refresh)
+  - [x] Play from USB drives / portable SSDs (1.6.4+ reads exFAT / FAT / NTFS directly in user space, so drives PICO 4 refuses to expose also work; hot-plug refresh)
   - [x] Automatic LAN device discovery (experimental; manual sources still work)
   - [x] SMB / WebDAV / DLNA direct LAN streaming, no copying needed
   - [x] Real SMB share enumeration (custom shares included); WebDAV 302 download chains; MP4 interleaved prefetch and high-bitrate buffering
@@ -84,9 +84,11 @@
 ## Download
 
 Get it from [Releases](https://github.com/wanfneg/VRFunScriptCast-Releases/releases/latest) or install from [SideQuest](https://sidequestvr.com/app/63810).
-Single `arm64` APK; same-signature builds upgrade in place. Current **v1.6.3** (~75 MB; one bundled scene, the other 7 downloaded on demand); new versions can be downloaded and installed from inside the app; see Releases for the full bilingual notes.
+Single `arm64` APK; same-signature builds upgrade in place. Current **v1.6.4** (~75 MB; one bundled scene, the other 7 downloaded on demand); new versions can be downloaded and installed from inside the app; see Releases for the full bilingual notes.
 
 - **Discord (feedback / testing):** https://discord.com/invite/fXKaVbn4NF
+- **QQ group (feedback, China):** 1059840400
+- **In-app report:** Settings → About → Report a problem — pick the problem types and get a log bundle in one tap
 
 See the **[User Guide](docs/user-guide.en.md)** for details (known limitations / features / install / quick start / FAQ).
 
