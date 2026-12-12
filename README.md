@@ -84,7 +84,7 @@
 ## 下载
 
 可以从 [Releases](https://github.com/wanfneg/VRFunScriptCast-Releases/releases/latest) 下载，或从 [SideQuest](https://sidequestvr.com/app/63810) 安装。
-单一 `arm64` APK，同签名直接覆盖升级。当前 **v1.6.5**（约 75 MB；默认 1 个场景，其余 7 个按需下载）；应用内可直接检查并下载新版本；完整中英更新说明见 Releases。
+单一 `arm64` APK，同签名直接覆盖升级。当前 **v1.6.6**（约 75 MB；默认 1 个场景，其余 7 个按需下载）；应用内可直接检查并下载新版本；完整中英更新说明见 Releases。
 
 - **Discord（反馈 / 测试交流）**：https://discord.com/invite/fXKaVbn4NF
 - **QQ 群（国内反馈）**：1059840400

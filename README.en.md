@@ -84,7 +84,7 @@
 ## Download
 
 Get it from [Releases](https://github.com/wanfneg/VRFunScriptCast-Releases/releases/latest) or install from [SideQuest](https://sidequestvr.com/app/63810).
-Single `arm64` APK; same-signature builds upgrade in place. Current **v1.6.5** (~75 MB; one bundled scene, the other 7 downloaded on demand); new versions can be downloaded and installed from inside the app; see Releases for the full bilingual notes.
+Single `arm64` APK; same-signature builds upgrade in place. Current **v1.6.6** (~75 MB; one bundled scene, the other 7 downloaded on demand); new versions can be downloaded and installed from inside the app; see Releases for the full bilingual notes.
 
 - **Discord (feedback / testing):** https://discord.com/invite/fXKaVbn4NF
 - **QQ group (feedback, China):** 1059840400
