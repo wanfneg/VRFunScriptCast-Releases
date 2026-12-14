@@ -48,7 +48,7 @@
 - [x] Flat-video enhancements
   - [x] Halo / ambient light layers with separate switches and strength; colours follow the video edge in real time, with a soft floor contact shadow
   - [x] 2D-to-3D (experimental, flat-projection mono only; depth and parallax estimated on the headset per frame, video never uploaded; the 3D popover adjusts Depth / Convergence or resets; **off by default**, can be auto-enabled in Settings → Playback defaults)
-  - [x] AV1 software fallback (arm64 / Android 13+, 8-bit SDR; used when the platform decoder cannot handle it)
+  - [x] AV1 software fallback (arm64 / Android 10+, 8-bit and 10-bit SDR; used when the platform decoder cannot handle a track or fails)
 - [x] Video passthrough (MR)
   - [x] Green / blue / neutral-gray / light-gray chroma key + alpha channel + mask preview
   - [x] Auto-detects the dominant color of the current frame; survives video change / restart
@@ -84,7 +84,7 @@
 ## Download
 
 Get it from [Releases](https://github.com/wanfneg/VRFunScriptCast-Releases/releases/latest) or install from [SideQuest](https://sidequestvr.com/app/63810).
-Single `arm64` APK; same-signature builds upgrade in place. Current **v1.6.7** (~75 MB; one bundled scene, the other 7 downloaded on demand); new versions can be downloaded and installed from inside the app; see Releases for the full bilingual notes.
+Single `arm64` APK; same-signature builds upgrade in place. Current **v1.6.8** (~75 MB; one bundled scene, the other 7 downloaded on demand); new versions can be downloaded and installed from inside the app; see Releases for the full bilingual notes.
 
 - **Discord (feedback / testing):** https://discord.com/invite/fXKaVbn4NF
 - **QQ group (feedback, China):** 1059840400
