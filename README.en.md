@@ -35,6 +35,7 @@
 
 - [x] Meta Quest 3 (Android 14, verified)
 - [x] PICO 4 family (runs on real hardware; device / OS differences exist — include your device model and logs when reporting issues)
+- [x] PICO Space Pro (eye-gaze + pinch gestures verified on real hardware)
 - [x] Single `arm64-v8a` APK, no separate Quest / Pico builds
 
 ## Features
@@ -61,15 +62,15 @@
   - [x] Real SMB share enumeration (custom shares included); WebDAV 302 download chains; MP4 interleaved prefetch and high-bitrate buffering
   - [x] Library shortcuts, per-folder scroll memory, three-source state sync
   - [x] Local / network video covers (cover-fill crop, in-memory cache), directory sort & scroll memory, per-file resume
-  - [x] External subtitles `.srt` / `.ass` / `.ssa` auto-loaded by same name; embedded MKV subtitles (PGS / ASS etc.) with a unified CC toggle
+  - [x] External subtitles `.srt` / `.vtt` / `.ass` / `.ssa` / `.smi` / `.sub` auto-loaded (same folder, language/tag suffixes, `Subs` / `Subtitles` subfolders; local / USB / network sources); embedded MKV subtitles (PGS / ASS etc.) with a unified CC toggle
 - [x] FunScript sync
   - [x] Script auto-matching (same-name file → local script folder → remote script folder) + manual pick
   - [x] 24 waveform presets + RANDOM shuffle + BOOST; stroke range / speed sliders in real time
   - [x] One-tap emergency stop / boost / idle easing / linkage control
 - [x] Device linking (requires a license)
   - [x] BLE toys over Bluetooth
-  - [x] TCode / OSR Bluetooth SPP direct (OSR2 / SR6 / SSR1 and more; v0.2 / v0.3 selectable; single-axis / 4-axis / 6-axis, multi-axis is a test feature)
-  - [x] Intiface Central bridge (Buttplug, hundreds of devices)
+  - [x] TCode / OSR classic Bluetooth SPP and Bluetooth Low Energy direct (OSR2 / SR6 / SSR1 and more; v0.2 / v0.3 / v0.4 selectable; single-axis / 4-axis / 6-axis, multi-axis is a test feature)
+  - [x] Intiface Central bridge (Buttplug, compatible with new and legacy servers, hundreds of devices)
   - [x] The Handy (FW4, BLE; motion is beta and drives the device once a script plays; default 0–100 stroke range, custom ranges pending verification)
   - [x] Stroke range / speed limit / invert / OC mode
 - [x] Interface & interaction
@@ -84,7 +85,7 @@
 ## Download
 
 Get it from [Releases](https://github.com/wanfneg/VRFunScriptCast-Releases/releases/latest) or install from [SideQuest](https://sidequestvr.com/app/63810).
-Single `arm64` APK; same-signature builds upgrade in place. Current **v1.6.8** (~75 MB; one bundled scene, the other 7 downloaded on demand); new versions can be downloaded and installed from inside the app; see Releases for the full bilingual notes.
+Single `arm64` APK; same-signature builds upgrade in place. Current **v1.7.0** (~75 MB; one bundled scene, the other 7 downloaded on demand); new versions can be downloaded and installed from inside the app; see Releases for the full bilingual notes.
 
 - **Discord (feedback / testing):** https://discord.com/invite/fXKaVbn4NF
 - **QQ group (feedback, China):** 1059840400

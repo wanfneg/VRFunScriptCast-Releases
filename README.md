@@ -35,6 +35,7 @@
 
 - [x] Meta Quest 3（Android 14，已验收）
 - [x] PICO 4 系列（已实机运行；机型 / 系统版本差异较大，遇异常请附机型与日志反馈）
+  - [x] PICO Space Pro（眼动注视 / 手势捏合已实机验证）
 - [x] arm64-v8a 单包，不分 Quest / Pico
 
 ## 功能
@@ -61,15 +62,15 @@
 - [x] 局域网设备自动发现（实验功能，找不到可手动添加地址）
 - [x] 媒体库快捷收藏、浏览位置自动记忆、三来源状态同步
   - [x] 本地 / 网络视频封面缩略图（铺满裁切、内存缓存）、目录排序与滚动位置记忆、逐文件续播记忆
-  - [x] 外挂字幕 `.srt` / `.ass` / `.ssa` 同目录同名自动加载；MKV 内嵌字幕（PGS / ASS 等）可显示，CC 开关统一控制
+  - [x] 外挂字幕 `.srt` / `.vtt` / `.ass` / `.ssa` / `.smi` / `.sub` 自动加载（同目录、语言/版本后缀、`Subs` / `Subtitles` 文件夹；本地 / U 盘 / 网络源均支持）；MKV 内嵌字幕（PGS / ASS 等）可显示，CC 开关统一控制
 - [x] FunScript 同步
   - [x] 脚本自动匹配（同目录同名 → 本地脚本文件夹 → 远程脚本文件夹）+ 手动点选
   - [x] 24 种波形预设 + RANDOM 循环随机 + BOOST 狂暴加速；行程 / 速度滑条实时可调
   - [x] 一键急停 / 一键爆发 / 待机缓动 / 联动控制
 - [x] 设备联动（需激活许可证）
   - [x] BLE 蓝牙设备直连
-  - [x] TCode / OSR 经典蓝牙 SPP 直连（OSR2 / SR6 / SSR1 等，v0.2 / v0.3 可选；单轴 / 4 轴 / 6 轴，多轴为测试功能）
-  - [x] Intiface Central 桥（Buttplug，数百种设备）
+  - [x] TCode / OSR 经典蓝牙 SPP 与蓝牙 BLE 直连（OSR2 / SR6 / SSR1 等，v0.2 / v0.3 / v0.4 可选；单轴 / 4 轴 / 6 轴，多轴为测试功能）
+  - [x] Intiface Central 桥（Buttplug，兼容新旧协议，数百种设备）
   - [x] The Handy（FW4，BLE；运动为内测，连接后播放脚本即驱动；默认行程 0–100，自定义行程待验证）
   - [x] 行程范围 / 限速 / 反转 / 狂暴模式（OC）
 - [x] 界面与交互
@@ -84,7 +85,7 @@
 ## 下载
 
 可以从 [Releases](https://github.com/wanfneg/VRFunScriptCast-Releases/releases/latest) 下载，或从 [SideQuest](https://sidequestvr.com/app/63810) 安装。
-单一 `arm64` APK，同签名直接覆盖升级。当前 **v1.6.8**（约 75 MB；默认 1 个场景，其余 7 个按需下载）；应用内可直接检查并下载新版本；完整中英更新说明见 Releases。
+单一 `arm64` APK，同签名直接覆盖升级。当前 **v1.7.0**（约 75 MB；默认 1 个场景，其余 7 个按需下载）；应用内可直接检查并下载新版本；完整中英更新说明见 Releases。
 
 - **Discord（反馈 / 测试交流）**：https://discord.com/invite/fXKaVbn4NF
 - **QQ 群（国内反馈）**：1059840400
